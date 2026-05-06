@@ -94,3 +94,7 @@ The skill uses **Puppeteer screenshot-and-compose** for PDF export — not `wkht
 ## 📄 License
 
 MIT
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/karinecsy-collab/awesome-deck-pdf.svg)](https://skill-history.com/karinecsy-collab/awesome-deck-pdf)
